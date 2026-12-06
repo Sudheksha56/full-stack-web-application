@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudheksha P. - Resume</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+        margin: 0;
+        padding: 32px 16px;
+        line-height: 1.55;
+      }
+      .resume-sheet {
+        max-width: 780px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 40px 44px;
+      }
+      .resume-header {
+        border-bottom: 2px solid #0b162c;
+        padding-bottom: 18px;
+        margin-bottom: 24px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 28px;
+        color: #0b162c;
+      }
+      .subtitle {
+        font-size: 15px;
+        font-weight: 600;
+        color: #2563eb;
+        margin: 0 0 10px;
+      }
+      .contact-line {
+        font-size: 13.5px;
+        color: #475569;
+      }
+      h2 {
+        font-size: 14px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #0b162c;
+        border-bottom: 1px solid #cbd5e1;
+        padding-bottom: 5px;
+        margin: 24px 0 12px;
+      }
+      p, li {
+        font-size: 14px;
+        color: #334155;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      .print-bar {
+        max-width: 780px;
+        margin: 0 auto 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .print-btn {
+        background: #0b162c;
+        color: #ffffff;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      @media print {
+        body { background: #ffffff; padding: 0; }
+        .print-bar { display: none; }
+        .resume-sheet { border: none; padding: 12px 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="print-bar">
+      <span style="font-size: 13px; color: #475569;">Printable Resume Template — Replace placeholders before sharing</span>
+      <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="resume-sheet">
+      <header class="resume-header">
+        <h1>Sudheksha P.</h1>
+        <p class="subtitle">B.E. Computer and Communication Engineering &middot; Second Year</p>
+        <div class="contact-line">
+          V.S.B Engineering College, Karur &middot; Email: sudheksha7@gmail.com &middot;
+          LinkedIn: https://www.linkedin.com/in/sudheksha-paramasivam-19238735a/
+        </div>
+      </header>
+
+      <section>
+        <h2>Career Objective</h2>
+        <p>
+          Aspiring Developer, Problem Solver, and Innovator pursuing B.E. in Computer and Communication Engineering at
+          V.S.B Engineering College, Karur. Focused on building clean, responsive web applications and backend systems
+          while strengthening core software engineering fundamentals.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <p>
+          <strong>B.E. Computer and Communication Engineering</strong> — V.S.B Engineering College, Karur<br />
+          Second Year Undergraduate &middot; Current CGPA: 7.75 / 10.00
+        </p>
+        <p>
+          <strong>Higher Secondary Certificate (HSC)</strong> — [Add School Name, Board, Year, and Percentage]
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <ul>
+          <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript, React.js</li>
+          <li><strong>Backend &amp; Database:</strong> Node.js, MySQL</li>
+          <li><strong>Languages &amp; Tools:</strong> Python, Java, Git &amp; GitHub, VS Code</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <ul>
+          <li><strong>Personal Portfolio Website</strong> — Responsive personal portfolio built with HTML5, CSS3, and JavaScript.</li>
+          <li><strong>Student Registration App</strong> — Multi-field student registration interface with client-side validation.</li>
+          <li><strong>Student Management REST API</strong> — Structured RESTful API endpoints for student CRUD operations.</li>
+          <li><strong>Full Stack Student Management System</strong> — End-to-end student records portal connecting frontend UI, backend API, and MySQL database.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

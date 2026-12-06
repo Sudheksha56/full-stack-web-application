@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudheksha P. | Personal Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Sudheksha P., B.E. Computer and Communication Engineering student at V.S.B Engineering College, Karur."
+    />
+    <meta property="og:title" content="Sudheksha P. | Personal Portfolio" />
+    <meta
+      property="og:description"
+      content="Aspiring Developer | Problem Solver | Innovator — B.E. Computer and Communication Engineering portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to main content</a>
+
+    <!-- Dark Navy Top Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-lockup" aria-label="Sudheksha P. Home">
+          <span class="brand-logo" aria-hidden="true">SP</span>
+          <span class="brand-name">Sudheksha P.</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active" data-nav="home">Home</a>
+          <a href="#about" class="nav-link" data-nav="about">About Me</a>
+          <a href="#education" class="nav-link" data-nav="education">Education</a>
+          <a href="#skills" class="nav-link" data-nav="skills">Technical Skills</a>
+          <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-electric btn-sm nav-resume-btn" data-resume-trigger>
+            <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download Resume</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+          <a href="#home" class="mobile-nav-link" data-nav="home">Home</a>
+          <a href="#about" class="mobile-nav-link" data-nav="about">About Me</a>
+          <a href="#education" class="mobile-nav-link" data-nav="education">Education</a>
+          <a href="#skills" class="mobile-nav-link" data-nav="skills">Technical Skills</a>
+          <a href="#projects" class="mobile-nav-link" data-nav="projects">Projects</a>
+          <a href="#contact" class="mobile-nav-link" data-nav="contact">Contact</a>
+          <button type="button" class="btn btn-electric mobile-resume-btn" data-resume-trigger>
+            Download Resume
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section (Dark Navy + White + Electric Blue) -->
+      <section id="home" class="hero-section">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="container hero-container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <p class="hero-degree">B.E. Computer and Communication Engineering</p>
+              <h1 class="hero-title">Hello, I'm Sudheksha P.</h1>
+              <p class="hero-tagline">Aspiring Developer | Problem Solver | Innovator</p>
+
+              <p class="hero-intro">
+                I am a second-year undergraduate student at <strong>V.S.B Engineering College, Karur</strong>, focused
+                on building reliable web applications, clean software interfaces, and structured backend foundations.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="#projects" class="btn btn-electric">View My Projects</a>
+                <button type="button" class="btn btn-outline-light" data-resume-trigger>
+                  <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                  <span>Download Resume</span>
+                </button>
+              </div>
+
+              <div class="hero-social-row" aria-label="Direct Contact and Social Profiles">
+                <a
+                  href="https://www.linkedin.com/in/sudheksha-paramasivam-19238735a/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hero-social-btn"
+                  aria-label="LinkedIn Profile"
+                  title="LinkedIn Profile"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+
+                <button
+                  type="button"
+                  class="hero-social-btn github-placeholder-trigger"
+                  aria-label="GitHub Profile (Customizable Link)"
+                  title="GitHub Profile"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                  <span>GitHub</span>
+                </button>
+
+                <a
+                  href="mailto:sudheksha7@gmail.com"
+                  class="hero-social-btn"
+                  aria-label="Send Email to sudheksha7@gmail.com"
+                  title="sudheksha7@gmail.com"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>Email</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Side: Profile Photo with Glowing Circular Electric Blue Background & Decorative Elements -->
+            <div class="hero-visual">
+              <div class="portrait-orbit-stage">
+                <div class="portrait-glow" aria-hidden="true"></div>
+                <div class="portrait-ring-outer" aria-hidden="true"></div>
+                <div class="portrait-ring-inner" aria-hidden="true"></div>
+                <div class="portrait-node portrait-node-1" aria-hidden="true"></div>
+                <div class="portrait-node portrait-node-2" aria-hidden="true"></div>
+                <div class="portrait-node portrait-node-3" aria-hidden="true"></div>
+
+                <div class="portrait-circle" id="portrait-circle">
+                  <img
+                    src="/assets/aistudio/My_photo_1ba57b8a.jpeg"
+                    alt="Profile photograph of Sudheksha P."
+                    class="portrait-img"
+                    id="profile-photo"
+                  />
+                  <div class="portrait-fallback" id="profile-fallback" hidden>
+                    <span>SP</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section section-white">
+        <div class="container">
+          <div class="about-split">
+            <div class="about-image-wrap reveal">
+              <div class="media-card">
+                <img
+                  src="/src/assets/images/about_coding_workspace_1796544382499.jpg"
+                  alt="Software developer coding workspace with dark navy code editor"
+                  class="media-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback" hidden>
+                  <span>Coding Workspace</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-copy reveal">
+              <p class="section-kicker">About Me</p>
+              <h2 class="section-title">Who Am I?</h2>
+              <p class="about-paragraph">
+                I am <strong>Sudheksha P.</strong>, a passionate Computer and Communication Engineering student at
+                <strong>V.S.B Engineering College, Karur</strong>. Currently in my second year of undergraduate studies
+                with a <strong>7.75 CGPA</strong>, I am steadily building strong foundations across programming, web
+                technologies, databases, and communication systems.
+              </p>
+              <p class="about-paragraph">
+                I enjoy translating engineering concepts into structured, maintainable software—whether designing clean
+                user interfaces on the frontend or organizing data and APIs on the backend. I approach every project with
+                curiosity, analytical thinking, and continuous learning.
+              </p>
+              <div class="about-actions">
+                <a href="#education" class="btn btn-navy">Academic Background</a>
+                <a href="#contact" class="btn btn-outline-navy">Get In Touch</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Academic Details Cards Section -->
+      <section id="education" class="section section-tinted">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Education</p>
+            <h2 class="section-title">Academic Details</h2>
+            <p class="section-subtitle">
+              Current undergraduate standing and institutional profile at V.S.B Engineering College, Karur.
+            </p>
+          </div>
+
+          <div class="academic-cards-grid">
+            <article class="academic-card reveal">
+              <div class="academic-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <span class="academic-card-label">Degree Program</span>
+              <h3 class="academic-card-value">B.E. Computer &amp; Communication Engineering</h3>
+            </article>
+
+            <article class="academic-card reveal">
+              <div class="academic-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M3 21h18" />
+                  <path d="M5 21V7l8-4v18" />
+                  <path d="M19 21V11l-6-4" />
+                  <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
+                </svg>
+              </div>
+              <span class="academic-card-label">College</span>
+              <h3 class="academic-card-value">V.S.B Engineering College, Karur</h3>
+            </article>
+
+            <article class="academic-card reveal">
+              <div class="academic-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <span class="academic-card-label">Current Year</span>
+              <h3 class="academic-card-value">Second Year</h3>
+            </article>
+
+            <article class="academic-card reveal">
+              <div class="academic-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                </svg>
+              </div>
+              <span class="academic-card-label">Academic Performance</span>
+              <h3 class="academic-card-value tabular-nums">7.75 CGPA</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="section section-white">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div class="section-header">
+              <p class="section-kicker">Technical Skills</p>
+              <h2 class="section-title">Languages, Frameworks &amp; Tools</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter skills">
+              <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">
+                All (10)
+              </button>
+              <button type="button" class="filter-btn" data-skill-filter="frontend" role="tab" aria-selected="false">
+                Frontend
+              </button>
+              <button type="button" class="filter-btn" data-skill-filter="backend" role="tab" aria-selected="false">
+                Backend &amp; DB
+              </button>
+              <button type="button" class="filter-btn" data-skill-filter="core" role="tab" aria-selected="false">
+                Languages &amp; Tools
+              </button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <article class="skill-card reveal" data-skill-category="frontend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M4 3h16l-1.5 15L12 21l-6.5-3L4 3z" />
+                  <path d="M8 8h8l-.5 4H9l.3 3L12 16l2.7-1 .2-2" />
+                </svg>
+              </div>
+              <span class="skill-meta">Frontend · Markup</span>
+              <h3 class="skill-name">HTML5</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="frontend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect width="18" height="18" x="3" y="3" rx="3" />
+                  <path d="M8 9h8M8 12h6M8 15h8" />
+                </svg>
+              </div>
+              <span class="skill-meta">Frontend · Styling</span>
+              <h3 class="skill-name">CSS3</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="frontend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect width="18" height="18" x="3" y="3" rx="3" />
+                  <path d="M10 9v6a2 2 0 0 1-2 2H7" />
+                  <path d="M17 9h-2a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2" />
+                </svg>
+              </div>
+              <span class="skill-meta">Frontend · Scripting</span>
+              <h3 class="skill-name">JavaScript</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="frontend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="2.2" />
+                  <ellipse cx="12" cy="12" rx="9" ry="3.8" />
+                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)" />
+                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
+                </svg>
+              </div>
+              <span class="skill-meta">Frontend · UI Library</span>
+              <h3 class="skill-name">React.js</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="backend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2 3.5 7v10L12 22l8.5-5V7L12 2z" />
+                  <path d="M9 15V9l6 6V9" />
+                </svg>
+              </div>
+              <span class="skill-meta">Backend · Runtime</span>
+              <h3 class="skill-name">Node.js</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="backend">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <ellipse cx="12" cy="5" rx="8" ry="3" />
+                  <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                  <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+                </svg>
+              </div>
+              <span class="skill-meta">Database · Relational</span>
+              <h3 class="skill-name">MySQL</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="core">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="6" cy="6" r="2.5" />
+                  <circle cx="18" cy="6" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <path d="M6 8.5v7" />
+                  <path d="M18 8.5c0 4-6 4-12 7" />
+                </svg>
+              </div>
+              <span class="skill-meta">Workflow · Version Control</span>
+              <h3 class="skill-name">Git and GitHub</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="core">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3c-3.5 0-4 1.5-4 3.5V9h8V6.5C16 4.5 15.5 3 12 3z" />
+                  <path d="M8 9H5.5C3.5 9 3 10.5 3 12.5S3.5 16 5.5 16H8v-4h8v-3H8z" />
+                  <path d="M16 15h2.5c2 0 2.5-1.5 2.5-3.5S20.5 8 18.5 8H16" />
+                  <path d="M12 21c3.5 0 4-1.5 4-3.5V15H8v2.5c0 2 .5 3.5 4 3.5z" />
+                </svg>
+              </div>
+              <span class="skill-meta">Language · General Purpose</span>
+              <h3 class="skill-name">Python</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="core">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 12h10v4a5 5 0 0 1-10 0v-4z" />
+                  <path d="M16 13h2a2 2 0 0 1 0 4h-2" />
+                  <path d="M5 20h12" />
+                  <path d="M9 4c0 1.5 1.5 1.5 1.5 3S9 8.5 9 10" />
+                  <path d="M13 4c0 1.5 1.5 1.5 1.5 3S13 8.5 13 10" />
+                </svg>
+              </div>
+              <span class="skill-meta">Language · Object-Oriented</span>
+              <h3 class="skill-name">Java</h3>
+            </article>
+
+            <article class="skill-card reveal" data-skill-category="core">
+              <div class="skill-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M16.5 3.5 21 5.5v13l-4.5 2-9-8.5 9-8.5z" />
+                  <path d="M3 8.5 7.5 12 3 15.5l1.5 1.5L16.5 5.5" />
+                  <path d="M4.5 7 16.5 18.5" />
+                </svg>
+              </div>
+              <span class="skill-meta">Editor · Development IDE</span>
+              <h3 class="skill-name">VS Code</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section id="projects" class="section section-tinted">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Portfolio Showcase</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Selected web and software development projects showcasing responsive interfaces, RESTful architecture,
+              and database integration.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/project_portfolio_ui_1796544383578.jpg"
+                  alt="Personal Portfolio Website displayed on laptop screen"
+                  class="project-img"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Web Design &middot; Frontend</div>
+                <h3 class="project-title">Personal Portfolio Website</h3>
+                <p class="project-desc">
+                  Responsive corporate portfolio built with HTML5, CSS3, and vanilla JavaScript featuring smooth section
+                  navigation, interactive skill filtering, and client-side form validation.
+                </p>
+                <div class="project-tech">HTML5 &middot; CSS3 &middot; JavaScript</div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-navy btn-sm project-detail-btn" data-project-id="portfolio">
+                    View Details
+                  </button>
+                  <button type="button" class="btn-link github-placeholder-trigger">GitHub Repo</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/project_registration_app_1796544383359.jpg"
+                  alt="Student Registration App interface displayed on desktop monitor"
+                  class="project-img"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Web Application &middot; Validation</div>
+                <h3 class="project-title">Student Registration App</h3>
+                <p class="project-desc">
+                  Structured student enrollment web application with multi-section input forms, real-time field
+                  validation, and responsive desktop-to-mobile form usability.
+                </p>
+                <div class="project-tech">HTML5 &middot; CSS3 &middot; JavaScript</div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-navy btn-sm project-detail-btn" data-project-id="registration">
+                    View Details
+                  </button>
+                  <button type="button" class="btn-link github-placeholder-trigger">GitHub Repo</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/project_rest_api_1796544382832.jpg"
+                  alt="Student Management REST API architecture and JSON endpoint documentation"
+                  class="project-img"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Backend Service &middot; REST API</div>
+                <h3 class="project-title">Student Management REST API</h3>
+                <p class="project-desc">
+                  RESTful backend service providing structured CRUD endpoints, request validation, and JSON responses
+                  for managing student profiles and academic records.
+                </p>
+                <div class="project-tech">Node.js &middot; REST &middot; MySQL</div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-navy btn-sm project-detail-btn" data-project-id="rest-api">
+                    View Details
+                  </button>
+                  <button type="button" class="btn-link github-placeholder-trigger">GitHub Repo</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/project_management_system_1796544384272.jpg"
+                  alt="Full Stack Student Management System dashboard interface"
+                  class="project-img"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">Full Stack &middot; End-to-End</div>
+                <h3 class="project-title">Full Stack Student Management System</h3>
+                <p class="project-desc">
+                  Integrated full-stack student directory connecting a responsive frontend interface with Node.js API
+                  routes and persistent MySQL database storage.
+                </p>
+                <div class="project-tech">React.js &middot; Node.js &middot; MySQL</div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-navy btn-sm project-detail-btn" data-project-id="fullstack">
+                    View Details
+                  </button>
+                  <button type="button" class="btn-link github-placeholder-trigger">GitHub Repo</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section (Get In Touch Card + Validated Contact Form) -->
+      <section id="contact" class="section section-white">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Contact</p>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+              Feel free to connect regarding academic collaborations, internships, or software development projects.
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <!-- Get In Touch Contact Card -->
+            <aside class="contact-card reveal" aria-label="Direct Contact Card">
+              <h3 class="contact-card-title">Direct Contact Information</h3>
+              <p class="contact-card-copy">
+                Reach out directly by email or connect with me on LinkedIn. I welcome learning opportunities and
+                engineering discussions.
+              </p>
+
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Email Address</span>
+                  <a href="mailto:sudheksha7@gmail.com" class="contact-detail-value">sudheksha7@gmail.com</a>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/sudheksha-paramasivam-19238735a/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-detail-value"
+                  >
+                    Sudheksha Paramasivam
+                  </a>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Institution</span>
+                  <span class="contact-detail-value">V.S.B Engineering College, Karur</span>
+                </div>
+              </div>
+
+              <div class="contact-card-actions">
+                <a href="mailto:sudheksha7@gmail.com" class="btn btn-electric">
+                  <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>Contact Me via Email</span>
+                </a>
+                <button type="button" class="btn btn-outline-light" id="copy-email-btn" data-email="sudheksha7@gmail.com">
+                  Copy Email
+                </button>
+              </div>
+            </aside>
+
+            <!-- JavaScript Validated Contact Form -->
+            <form id="contact-form" class="contact-form reveal" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Project discussion, internship, or inquiry"
+                  required
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="contact-message">Message</label>
+                  <span class="char-counter tabular-nums" id="message-counter">0 / 500</span>
+                </div>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  maxlength="500"
+                  placeholder="Write your message (minimum 15 characters)..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-navy" id="submit-btn">Send Message</button>
+                <button type="reset" class="btn btn-outline-navy" id="reset-btn">Clear Form</button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dark Navy Footer -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <div class="footer-lockup">
+            <span class="brand-logo" aria-hidden="true">SP</span>
+            <span class="footer-name">Sudheksha P.</span>
+          </div>
+          <p class="footer-subtitle">
+            B.E. Computer and Communication Engineering &middot; V.S.B Engineering College, Karur
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Technical Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a
+            href="https://www.linkedin.com/in/sudheksha-paramasivam-19238735a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-link"
+            aria-label="LinkedIn"
+          >
+            LinkedIn
+          </a>
+          <span aria-hidden="true">&middot;</span>
+          <button type="button" class="footer-social-btn github-placeholder-trigger">GitHub</button>
+          <span aria-hidden="true">&middot;</span>
+          <a href="mailto:sudheksha7@gmail.com" class="footer-social-link">sudheksha7@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span id="current-year">2026</span> Sudheksha P. All rights reserved.</p>
+        <p class="footer-love">Designed with ❤️ for Innovation</p>
+      </div>
+    </footer>
+
+    <!-- Interactive Details & Resume Modal -->
+    <div class="modal-backdrop" id="portfolio-modal" hidden>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+        <div class="modal-header">
+          <div>
+            <p class="modal-kicker" id="modal-kicker">Details</p>
+            <h3 class="modal-title" id="modal-title">Modal Title</h3>
+          </div>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+        <div class="modal-footer" id="modal-footer"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Notification Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
